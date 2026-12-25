@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local environment cache & scratch
+.work/
+scratch/
+*.log
+
+# User thesis documents (never commit real manuscripts)
+*.docx
+*.doc
+*.pdf
+*.tmp
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
